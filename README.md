@@ -9,6 +9,8 @@
 ![Test](https://github.com/cosmos/iavl/workflows/Test/badge.svg?branch=master)
 [![Discord chat](https://img.shields.io/discord/669268347736686612.svg)](https://discord.gg/AzefAFd)
 
+plume-v1.0.2 -> v0.1.8
+
 **Note: Requires Go 1.17+**
 
 A versioned, snapshottable (immutable) AVL+ tree for persistent data.
